@@ -1,0 +1,4 @@
+
+Als je op zoek bent naar manieren om een positieve impact te maken, overweeg dan om te doneren aan een van de [top 10 goede doelen](https://whydonate.com/nl/blog/top-10-goede-doelen/). Deze [goede doelen lijst](https://whydonate.com/nl/blog/top-10-goede-doelen/) bevat een zorgvuldig geselecteerde groep van organisaties die zich inzetten voor verschillende cruciale kwesties, zoals gezondheidszorg, onderwijs, milieubescherming, en het bestrijden van armoede.
+## Maak Een Verschil Met Jouw Donatie
+Door bij te dragen aan een van deze goede doelen, help je niet alleen de direct betrokkenen, maar draag je ook bij aan een betere wereld. Ontdek hoe jouw donatie een verschil kan maken en kies uit de top 10 goede doelen die jouw steun verdienen. Samen kunnen we werken aan een betere toekomst voor iedereen.
